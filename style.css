@@ -1,0 +1,227 @@
+/* ----------------------------------
+   基本設定
+---------------------------------- */
+body {
+  font-family:
+    "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans",
+    Sans-serif;
+  background-color: #f4f6f0;
+  color: #333333;
+  line-height: 1.6;
+  padding: 40px 0px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* ----------------------------------
+   タイトル
+---------------------------------- */
+.topTitle {
+  max-width: 600px;
+  text-align: center;
+  margin: 0 auto;
+  
+}
+
+.topTitle a,h1 {
+  text-align: center;
+  color: #2d5a27;
+  margin-bottom: 30px;
+  font-size: 1.8rem;
+  text-decoration: none;
+  font-style: normal;
+}
+h1:hover {
+  color: #a3c9a8;
+}
+
+/* ----------------------------------
+   検索フォーム・ボタン
+---------------------------------- */
+.btn {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 auto;
+}
+
+#searchInput {
+  width: 60%;
+  max-width: 400px;
+  padding: 12px 16px;
+  border: 2px solid #a3c9a8;
+  border-radius: 15px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+  background-color: #ffffff;
+}
+
+#searchInput:focus {
+  border-color: #438a5e;
+}
+
+#searchBtn {
+  padding: 12px 24px;
+  background-color: #438a5e;
+  color: #ffffff;
+  border: none;
+  border-radius: 15px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition:
+    background-color 0.3s,
+    transform 0.1s;
+}
+
+#searchBtn:hover {
+  background-color: #2d5a27;
+}
+
+#searchBtn:active {
+  transform: scale(0.98);
+}
+
+/* ----------------------------------
+    経過時間・ローディング表示
+---------------------------------- */
+.time_header {
+  text-align: center;
+  color: #666666;
+  font-size: 0.9rem;
+}
+
+.loading_box {
+  background-color: #ffffff;
+  border: 2px dashed #a3c9a8;
+  border-radius: 12px;
+  padding: 30px;
+  width: 65%;
+  text-align: center;
+  margin: 20px auto;
+}
+
+.loading_box p {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.loading_box .quote {
+  color: #2d5a27;
+  font-style: italic;
+  background-color: #f0f7f4;
+  padding: 12px 18px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* ----------------------------------
+   映画カード・表示エリア
+---------------------------------- */
+#resultContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.film_card_wrapper {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  margin: 0 auto;
+  width: 90%;
+  padding: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+  transition: transform 0.2s;
+}
+.imgs_wrapper {
+  max-width: 800px;
+  margin: 20px auto;
+  padding-left: 15px;
+}
+#allImgs h2 {
+  color: #2d5a27;
+  font-size: 1rem;
+}
+
+#allImgs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.top_imgs img {
+  width: 100px;
+  border-radius: 10px;
+}
+
+.film_card_wrapper:hover {
+  transform: translateY(-3px);
+}
+
+.film_card_wrapper h2 {
+  width: 100%;
+  font-size: 1.4rem;
+  color: #2d5a27;
+  border-bottom: 2px solid #f0f7f4;
+  padding-bottom: 8px;
+  margin-bottom: 5px;
+}
+
+.film_img {
+  flex: 0 0 200px;
+}
+
+.film_img img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.film_description {
+  flex: 1;
+  min-width: 250px;
+}
+
+.film_description p {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  color: #444444;
+}
+
+.film_description strong {
+  color: #2d5a27;
+}
+
+.film_description hr {
+  display: none; /* カードデザイン化したため既存のhrは非表示 */
+}
+
+.footer {
+  text-align: center;
+}
+.footer p, a {
+  font-style: italic;
+  color: #2d5a27;
+  border: none;
+}
+
+/* スマホ表示向けの調整 */
+@media (max-width: 600px) {
+  .film_card_wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .film_img {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 200px;
+  }
+}

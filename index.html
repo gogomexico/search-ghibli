@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ジブリ作品検索</title>
+</head>
+
+<body>
+    <div class="wrapper">
+        <!-- title -->
+        <div class="topTitle">
+            <a href="./index.html">
+                <h1>ジブリ作品検索</h1>
+            </a>
+            <p>作品名(和名・英名)からジブリ作品を検索</p>
+        </div>
+
+        <!-- search -->
+        <div class="btn">
+            <input type="text" id="searchInput" placeholder="例） トトロ">
+            <button type="button" id="searchBtn">検索</button>
+        </div>
+
+        <!-- search result -->
+        <div id="resultContainer"></div>
+
+
+        <!-- all cards -->
+        <div class="imgs_wrapper">
+            <div id="allImgs"></div>
+        </div>
+
+        <div class="footer">
+            <p>Thanks to
+                <a href="https://ghibliapi.vercel.app/">Ghibli API</a>
+                🌱
+            </p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
